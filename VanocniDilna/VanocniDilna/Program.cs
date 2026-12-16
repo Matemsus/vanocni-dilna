@@ -22,11 +22,16 @@ class Program
 
         Console.WriteLine("*****SEZNAM PRANI*****");
         
-        for (int i = 0; i < darky.Count; i++)
+        for (int i = 1; i <= darky.Count; i++)
         {
-            Console.WriteLine($"{i+1}. {darky]}");
+            Console.WriteLine($"{i}.{darky[i - 1]}");
         }
 
         Console.WriteLine("**********************");
+
+        Console.WriteLine($"Tolik darku si prejes: {darky.Count}");
+
+        Console.ReadLine();
+
     }
 }
