@@ -10,13 +10,17 @@ class Program
         Console.WriteLine("Co má Ježíšek nadělit?");
         string? vstup = " ";
         List<string> darky = new List<string>();
-
+        double vstupCena = null;
+        List<string> darky = new List<string>();
+        List<double> cenaDarku = new List<double>();
+        
         while (vstup.Length !=0)
         {
             vstup = Console.ReadLine();
             if (vstup.Length !=0)
             {
                 darky.Add(vstup);
+                cenaDarku.Add(vstupCena);
             }
         }
 
