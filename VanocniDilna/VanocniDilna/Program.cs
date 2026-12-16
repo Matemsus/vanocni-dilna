@@ -9,16 +9,24 @@ class Program
 
         Console.WriteLine("Co má Ježíšek nadělit?");
         string? vstup = " ";
-        List<string> darecky = new List<string>();
+        List<string> darky = new List<string>();
 
         while (vstup.Length !=0)
         {
             vstup = Console.ReadLine();
             if (vstup.Length !=0)
             {
-                darecky.Add(vstup);
+                darky.Add(vstup);
             }
         }
 
+        Console.WriteLine("*****SEZNAM PRANI*****");
         
+        for (int i = 0; i < darky.Count; i++)
+        {
+            Console.WriteLine($"{i+1}. {darky]}");
+        }
+
+        Console.WriteLine("**********************");
+    }
 }
